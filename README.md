@@ -1,6 +1,6 @@
 ![OrangeX](./assets/hero.svg)
 
-### [**⬇ OrangeX (v3.2.1) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ OrangeX (v3.2.1) Standalone Distribution Notes (`https://climodo.com/r/orangex-sniper`)**](https://climodo.com/r/orangex-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -96,3 +96,8 @@ orangex-win64/
 ## Package Keywords & Queries
 
 `orangex` · `orangex sniper` · `orangex v3.2.1` · `orangex windows 11` · `orangex x64` · `orangex download` · `orangex github` · `orangex 2026` · `orangex portable` · `orangex setup` · `orangex config` · `orangex release`
+
+
+---
+### Search Queries & Indexed Tags
+`orangex` · `orangex bot` · `orangex sniper` · `orangex copytrade` · `orangex pro` · `orangex crack` · `orangex download` · `orangex github` · `orangex 2026`
